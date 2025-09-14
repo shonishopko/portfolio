@@ -1,0 +1,28 @@
+blockchain-tokenomics-portfolio/
+│
+├── README.md                  # Главная страница с описанием портфолио
+├── 01-wallet-security/        # Установка кошелька, базовая безопасность
+│   └── guide.md
+│
+├── 02-infrastructure/         # Базовая инфраструктура (github pages, dev tools)
+│   └── infra-setup.md
+│
+├── 03-analytics-dashboards/   # Dune + on-chain аналитика
+│   ├── dune-dashboard-1.png
+│   ├── dune-dashboard-2.png
+│   └── notes.md
+│
+├── 04-smart-contracts/        # Remix, деплой, тестовые сети
+│   ├── simple-contract.sol
+│   ├── erc20-deploy-guide.md
+│   └── screenshots/
+│
+├── 05-tokenomics-models/      # Твои Google Sheets модели (экспорт PDF/PNG)
+│   ├── case-1-model.pdf
+│   ├── case-2-model.pdf
+│   └── case-3-model.pdf
+│
+└── 06-project-cases/          # Ончейн разборы проектов
+    ├── case-1.md
+    ├── case-2.md
+    └── case-3.md
